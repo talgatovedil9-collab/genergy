@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; }
+body { font-family: Inter, Arial, sans-serif; margin: 0; background:#0f172a; color:#e2e8f0; }
+.card { background:#111827; border:1px solid #334155; border-radius:12px; padding:16px; }
+table { width:100%; border-collapse: collapse; }
+th, td { border-bottom:1px solid #334155; padding:10px; text-align:left; }
+.grid { display:grid; gap:16px; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); }
